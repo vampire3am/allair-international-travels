@@ -41,6 +41,27 @@ window.addEventListener(
   { passive: true },
 );
 updateNavigation();
+// One local arrival for the Kathmandu photograph; every image remains visible if JS fails.
+const contactImage = document.querySelector(".contact-photo img");
+if (contactImage && "IntersectionObserver" in window) {
+  let arrival;
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      observer.disconnect();
+      if (reducedMotion.matches) return;
+      arrival = contactImage.animate(
+        [{ clipPath: "inset(0 12% 0 0)" }, { clipPath: "inset(0)" }],
+        { duration: 850, easing: "cubic-bezier(.16,1,.3,1)" },
+      );
+    },
+    { threshold: 0.18 },
+  );
+  observer.observe(contactImage);
+  reducedMotion.addEventListener("change", () => {
+    if (reducedMotion.matches) arrival?.cancel();
+  });
+}
 let scrollFrame = 0;
 function cancelScroll() {
   cancelAnimationFrame(scrollFrame);

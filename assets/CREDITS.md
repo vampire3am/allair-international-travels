@@ -1,5 +1,13 @@
 # Destination photography credits
 
+## Additional journey photography — 2026-11-29
+Local images were downloaded at 1200px wide with JPEG quality 88 and visually inspected. Sources identify free use under the Unsplash License. See adjacent JSON files for exact download URLs.
+
+- `destinations/airport-departure.jpg`: Michael Kora, [airport terminal](https://unsplash.com/photos/1-3YWhxNbmc), 1200×800. Illustrates departure preparation, not All Air customers.
+- `destinations/kathmandu-city.jpg`: Rajat Kashyap, [Kathmandu temple architecture](https://unsplash.com/photos/e9aiUSfXNzg), 1200×801. City context, not the agency office.
+- `destinations/flight-window.jpg`: Cole Keister, [aircraft wing at sunset](https://unsplash.com/photos/CAqhtgZsZ6E), 1200×1800. Illustrative travel imagery.
+- The stays and transfer sections reuse the agency-supplied Marriott and Prado photographs. They do not imply partnership, fleet ownership or availability. Vehicle source/licence reference remains in `vehicles/photos/CREDITS.md`.
+
 Seven real destination photographs sourced for the All Air redesign. Verified on 2026-11-27: each Unsplash source page and direct image download returned HTTP 200; every downloaded JPEG was opened with view_image and visually inspected. Dimensions below were read from the downloaded JPEG files. Original aspect ratios are preserved. No generated photography or app code changes.
 
 ## License
