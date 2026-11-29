@@ -1,4 +1,181 @@
 /* All Air: landscape-led travel components. Form primitives remain in style.css. */
+/* Motion is feedback and spatial continuity; content is always visible by default. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (interpolate-size: allow-keywords) {
+    details {
+      interpolate-size: allow-keywords;
+    }
+    details::details-content {
+      block-size: 0;
+      overflow: clip;
+      opacity: 0;
+      transition:
+        block-size 360ms cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 220ms ease,
+        content-visibility 360ms allow-discrete;
+    }
+    details[open]::details-content {
+      block-size: auto;
+      opacity: 1;
+    }
+  }
+  .journey-review:not([hidden]) {
+    animation: review-arrival 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+@keyframes review-arrival {
+  from {
+    opacity: 0.35;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.site-header {
+  transition: box-shadow 250ms ease;
+}
+.site-header.is-scrolled {
+  box-shadow: 0 8px 24px rgb(24 62 55 / 7%);
+}
+.header-inner nav > a:not(.button) {
+  position: relative;
+}
+.header-inner nav > a:not(.button)::after {
+  content: "";
+  position: absolute;
+  bottom: 7px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.header-inner
+  nav
+  > a:not(.button):is(
+    :hover,
+    :focus-visible,
+    [aria-current="location"]
+  )::after {
+  transform: scaleX(1);
+}
+.header-inner nav > a:not(.button):hover {
+  text-decoration: none;
+}
+.button {
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.button:active {
+  transform: translateY(1px);
+}
+.button svg {
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.button:is(:hover, :focus-visible) svg {
+  transform: translateX(4px);
+}
+.text-link {
+  gap: 12px;
+}
+.text-link::after {
+  content: "";
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6'%3E%3Cpath d='M5 12h14m-6-6 6 6-6 6'/%3E%3C/svg%3E")
+    center/contain no-repeat;
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.text-link:is(:hover, :focus-visible)::after {
+  transform: translateX(4px);
+}
+.service-picker button {
+  transition:
+    color 180ms ease,
+    border-color 180ms ease;
+}
+.field input,
+.field select,
+.field textarea {
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+.service-list > details > summary:after,
+.planner-disclosure > summary:after {
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.photo-window {
+  overflow: hidden;
+  border-radius: 16px;
+}
+.photo-window img {
+  width: 100%;
+  transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.holiday-story .photo-window {
+  border-radius: 0;
+  padding: 0;
+}
+.destination:first-child .photo-window {
+  flex-shrink: 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .destination:is(:hover, :focus-within) .photo-window img,
+  .holiday-story:is(:hover, :focus-within) .photo-window img {
+    transform: scale(1.035);
+  }
+}
+@media (max-width: 800px) {
+  .header-inner nav.is-open {
+    animation: menu-arrival 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .header-inner nav > a:not(.button)::after {
+    right: auto;
+    width: 32px;
+  }
+}
+@keyframes menu-arrival {
+  from {
+    clip-path: inset(0 0 30%);
+    opacity: 0.2;
+  }
+  to {
+    clip-path: inset(0);
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .header-inner nav > a::after,
+  .button,
+  .button svg,
+  .text-link::after,
+  .service-picker button,
+  .field input,
+  .field select,
+  .field textarea,
+  .service-list > details > summary:after,
+  .planner-disclosure > summary:after,
+  .photo-window img {
+    transition: none !important;
+  }
+  .header-inner nav.is-open,
+  .journey-review:not([hidden]) {
+    animation: none !important;
+  }
+  .photo-window img {
+    transform: none !important;
+  }
+}
 :root {
   --ink: #183e37;
   --muted: #53665f;
@@ -669,7 +846,9 @@ h2 {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  :root { scroll-behavior: auto; }
+  :root {
+    scroll-behavior: auto;
+  }
   .hero-photo {
     animation: none;
   }

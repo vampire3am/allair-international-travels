@@ -1,5 +1,46 @@
 // Smooth same-page navigation with explicit cancellation and reduced-motion support.
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+// Keep the crop inside its own frame; a missing script never hides photography.
+document
+  .querySelectorAll(".destination > img, .holiday-story > img")
+  .forEach((photo) => {
+    const frame = document.createElement("div");
+    frame.className = "photo-window";
+    photo.before(frame);
+    frame.append(photo);
+  });
+const header = document.querySelector(".site-header");
+const sectionLinks = [
+  ...document.querySelectorAll('#primary-nav a[href^="#"]:not(.button)'),
+];
+let headerFrame = 0;
+function updateNavigation() {
+  header.classList.toggle("is-scrolled", scrollY > 24);
+  const boundary = header.offsetHeight + 100;
+  let current;
+  let currentTop = -Infinity;
+  for (const link of sectionLinks) {
+    const section = document.querySelector(link.getAttribute("href"));
+    const top = section?.getBoundingClientRect().top;
+    if (top <= boundary && top > currentTop) {
+      current = link;
+      currentTop = top;
+    }
+  }
+  for (const link of sectionLinks) {
+    if (link === current) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  }
+  headerFrame = 0;
+}
+window.addEventListener(
+  "scroll",
+  () => {
+    if (!headerFrame) headerFrame = requestAnimationFrame(updateNavigation);
+  },
+  { passive: true },
+);
+updateNavigation();
 let scrollFrame = 0;
 function cancelScroll() {
   cancelAnimationFrame(scrollFrame);

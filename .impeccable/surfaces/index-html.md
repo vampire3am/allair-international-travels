@@ -22,5 +22,7 @@ FORM: User-pinned upgrades supersede the visual output of seed 54956b34. The lat
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
+REFINEMENT: Add state-driven disclosure, menu and request-review transitions; contained photo hover/focus motion; moving link arrows; and active-section navigation. Preserve the existing composition and visible content. Respect reduced motion and keep native fallbacks. Avoid repeated scroll entrances and idle loops.
+
 ## Constraints and unresolved work
 Keep existing name/logo and production contact defaults. Keep admin as a local editing utility; do not store personal booking data there. User confirms no inventory provider or merchant account yet and asks for recommendations. Do not invent live prices or simulate confirmed booking/payment. Preserve core flights/student/tours/heli/hotel/transport services; remove irrelevant merchandise from the primary customer path.

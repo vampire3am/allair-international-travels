@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T08:56:04.023Z",
+  "generatedAt": "2026-11-29T09:04:32.343Z",
   "title": "Design System: All Air International Travels & Tours",
   "extensions": {
     "colorMeta": {
@@ -142,7 +142,7 @@
   ],
   "narrative": {
     "northStar": "Room for the journey",
-    "overview": "Landscape-led forest-green frontend: split hero, asymmetric destinations, route pills, sage student guidance, photo holiday stories, three-column services, forest process panel and native FAQs. Cancellable eased anchor navigation respects reduced motion.",
+    "overview": "Landscape-led forest-green frontend: split hero, asymmetric destinations, route pills, sage student guidance, photo holiday stories, three-column services, forest process panel and native FAQs. Cancellable eased anchor navigation respects reduced motion. State-driven motion refines native disclosures, mobile menu, journey review, link arrows and photo frames. Active navigation reflects the reading section; reduced motion removes spatial effects.",
     "keyCharacteristics": [
       "Self-hosted Manrope with large regular-weight type.",
       "Real unobscured photography, forest contrast and sage surfaces.",
