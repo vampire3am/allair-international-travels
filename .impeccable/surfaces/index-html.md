@@ -2,7 +2,7 @@
 version: 1
 slug: "index-html"
 primary_target: "index.html"
-related_targets: ["style.css","experience.css","app.js","motion.js"]
+related_targets: ["style.css","experience.css","services.css","app.js","motion.js","services.js"]
 ---
 
 # Homepage redesign
@@ -25,6 +25,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 REFINEMENT: Add state-driven disclosure, menu and request-review transitions; contained photo hover/focus motion; moving link arrows; and active-section navigation. Preserve the existing composition and visible content. Respect reduced motion and keep native fallbacks. Avoid repeated scroll entrances and idle loops.
 
 IMAGERY: The latest request adds high-quality photographs to previously text-only student, stay, transfer, itinerary and contact sections. Use real sourced photography with credits, descriptive alt text and responsive crops; do not imply stock subjects are agency customers or guaranteed inventory. Keep forms, FAQ and process steps clear. Add one localized Kathmandu photo arrival, with reduced-motion cancellation.
+
+SERVICE REPLACEMENT: The user supplied a screenshot rejecting the skinny three-column services layout. Replace only that section with a large editorial image/copy panel and three accessible service tabs. Switches move the selected pill, reveal the image and settle the copy; keyboard controls, reduced motion and a no-script all-services fallback remain. Preserve all planning actions and factual qualifications. Verify the screenshot's 1274px width in addition to desktop/mobile.
 
 ## Constraints and unresolved work
 Keep existing name/logo and production contact defaults. Keep admin as a local editing utility; do not store personal booking data there. User confirms no inventory provider or merchant account yet and asks for recommendations. Do not invent live prices or simulate confirmed booking/payment. Preserve core flights/student/tours/heli/hotel/transport services; remove irrelevant merchandise from the primary customer path.

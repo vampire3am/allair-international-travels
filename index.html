@@ -46,6 +46,7 @@
     />
     <link rel="stylesheet" href="/style.css" />
     <link rel="stylesheet" href="/experience.css" />
+    <link rel="stylesheet" href="/services.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -578,19 +579,32 @@
       </section>
       <section
         id="services"
-        class="section wrap practical-layout"
+        class="section wrap service-showcase"
         aria-labelledby="practical-heading"
       >
-        <div>
-          <h2 id="practical-heading">The rest of your journey, too.</h2>
-          <p class="section-intro">
-            A comfortable arrival matters. Bring your stay and transport plans
-            into the same conversation.
+        <header class="service-showcase-heading">
+          <h2 id="practical-heading">
+            A good journey.<br />Down to the details.
+          </h2>
+          <p>
+            Somewhere to settle in. A ride waiting for you. The travel details
+            that make everything feel a little easier.
           </p>
+        </header>
+        <div class="service-tabs" aria-label="Explore travel services" hidden>
+          <button type="button" id="stay-tab" data-panel="stay-panel">
+            Stays
+          </button>
+          <button type="button" id="transfer-tab" data-panel="transfer-panel">
+            Ground travel
+          </button>
+          <button type="button" id="itinerary-tab" data-panel="itinerary-panel">
+            Visa itineraries
+          </button>
         </div>
-        <div class="practical-services">
-          <article>
-            <figure class="service-photo editorial-photo">
+        <div class="service-stage">
+          <article class="service-feature" id="stay-panel">
+            <figure class="service-feature-photo editorial-photo">
               <img
                 src="/assets/hotels/marriott.jpg"
                 width="863"
@@ -598,23 +612,42 @@
                 loading="lazy"
                 alt="Kathmandu Marriott hotel exterior at dusk, illustrating a city stay."
               />
+              <figcaption>Kathmandu Marriott · illustrative stay</figcaption>
             </figure>
-            <h3>A stay that fits your plans</h3>
-            <p>
-              For Kathmandu, tell us your preferred neighbourhood, room setup
-              and check-in dates. Airport access, work commitments and early
-              arrivals can all shape the right choice.
-            </p>
-            <p>
-              Ask for the room category, meal plan, taxes and cancellation
-              deadline in your quote.
-            </p>
-            <button type="button" class="text-link" data-plan-service="hotel">
-              Plan a Kathmandu stay
-            </button>
+            <div class="service-feature-copy">
+              <h3>Check in.<br />Feel at home.</h3>
+              <p>
+                A quiet base for a busy city. Tell us your preferred
+                neighbourhood, room setup and dates; we’ll help you work through
+                the stay options.
+              </p>
+              <dl>
+                <div>
+                  <dt>Make it yours</dt>
+                  <dd>
+                    Airport access, work plans and early arrival requirements.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Before you confirm</dt>
+                  <dd>
+                    Ask for room category, meals, taxes and the cancellation
+                    deadline in your quote.
+                  </dd>
+                </div>
+              </dl>
+              <button type="button" class="button" data-plan-service="hotel">
+                Plan a Kathmandu stay<svg
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </button>
+            </div>
           </article>
-          <article>
-            <figure class="service-photo editorial-photo">
+          <article class="service-feature" id="transfer-panel">
+            <figure class="service-feature-photo editorial-photo">
               <img
                 src="/assets/vehicles/photos/toyota-prado.jpg"
                 width="1920"
@@ -622,27 +655,49 @@
                 loading="lazy"
                 alt="A white Toyota Land Cruiser Prado, illustrating an SUV transfer option."
               />
+              <figcaption>
+                Space for your people. Room for your plans.
+              </figcaption>
             </figure>
-            <h3>From arrival to your next stop</h3>
-            <p>
-              Airport pickups, city travel and group journeys need room for
-              people and luggage. Share your pickup point, destination,
-              passenger count and number of bags.
-            </p>
-            <p>
-              Discuss a sedan, SUV or larger group vehicle; the desk will check
-              suitability and availability.
-            </p>
-            <button
-              type="button"
-              class="text-link"
-              data-plan-service="transport"
-            >
-              Plan ground transport
-            </button>
+            <div class="service-feature-copy">
+              <h3>Land.<br />Keep moving.</h3>
+              <p>
+                From an airport pickup to a journey with your whole group. Plan
+                the road ahead around the people, the bags and where you need to
+                be.
+              </p>
+              <dl>
+                <div>
+                  <dt>Share the essentials</dt>
+                  <dd>
+                    Pickup point, destination, passenger count and number of
+                    bags.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Find the right fit</dt>
+                  <dd>
+                    Discuss a sedan, SUV or larger vehicle. Suitability and
+                    availability are checked by the desk.
+                  </dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                class="button"
+                data-plan-service="transport"
+              >
+                Plan ground transport<svg
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </button>
+            </div>
           </article>
-          <article>
-            <figure class="service-photo editorial-photo">
+          <article class="service-feature" id="itinerary-panel">
+            <figure class="service-feature-photo editorial-photo">
               <img
                 src="/assets/destinations/flight-window.jpg"
                 width="1200"
@@ -650,18 +705,39 @@
                 loading="lazy"
                 alt="An aircraft wing against a deep blue sky and orange sunset horizon."
               />
+              <figcaption>Your proposed journey, clearly set out.</figcaption>
             </figure>
-            <h3>An itinerary for your application</h3>
-            <p>
-              Need flight travel details for a visa application? Tell us the
-              destination, proposed dates and the embassy’s stated requirements.
-              Ask about validity and any service fee before proceeding.
-            </p>
-            <p>
-              A reservation or itinerary is separate from a visa decision and
-              may have an expiry time.
-            </p>
-            <a href="#contact" class="text-link">Ask about a visa itinerary</a>
+            <div class="service-feature-copy">
+              <h3>Prepare.<br />With a clearer plan.</h3>
+              <p>
+                Need flight travel details for a visa application? Bring your
+                proposed route, dates and the embassy’s stated requirements to
+                the conversation.
+              </p>
+              <dl>
+                <div>
+                  <dt>Know the conditions</dt>
+                  <dd>
+                    Ask about itinerary validity and any service fee before
+                    proceeding.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Keep it clear</dt>
+                  <dd>
+                    A reservation or itinerary is separate from a visa decision
+                    and may have an expiry time.
+                  </dd>
+                </div>
+              </dl>
+              <a href="#contact" class="button"
+                >Discuss a visa itinerary<svg
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+              ></a>
+            </div>
           </article>
         </div>
         <p class="service-photo-note">
@@ -894,5 +970,6 @@
     <script type="module" src="/cms-runtime.js"></script>
     <script type="module" src="/app.js"></script>
     <script type="module" src="/motion.js"></script>
+    <script type="module" src="/services.js"></script>
   </body>
 </html>
