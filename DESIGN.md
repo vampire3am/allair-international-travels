@@ -15,9 +15,9 @@
   "typography": {
     "display": {
       "fontFamily": "Manrope, sans-serif",
-      "fontSize": "clamp(4rem, 6.7vw, 6rem)",
+      "fontSize": "clamp(3rem, 4.5vw, 4.35rem)",
       "fontWeight": 400,
-      "lineHeight": 1.02,
+      "lineHeight": 1.08,
       "letterSpacing": "-0.04em"
     },
     "headline": {
@@ -96,12 +96,12 @@ Landscape-led travel from Kathmandu. The user rejected the basic white layout an
 Forest ink #183e37 on white; muted #53665f; sage #eef3ee; lines #d8e2db. Pale green #e0f0ca carries the hero action and process headings. Dark panels use white and #d3e1da supporting text. Focus remains #29725c.
 
 ## Typography
-Self-hosted Manrope regular, medium and semibold. Display reaches 6rem with regular weight and -0.04em tracking. Section headings use clamp(2rem,3.3vw,3rem), weight 400. Body remains 1rem/1.65; supporting text 0.875–0.9375rem. No condensed or system display face.
+Self-hosted Manrope regular, medium and semibold. Hero display uses clamp(3rem,4.5vw,4.35rem), regular weight, 1.08 line-height and -0.04em tracking. Section headings use clamp(2rem,3.3vw,3rem), weight 400. Body remains 1rem/1.65; supporting text 0.875–0.9375rem. No condensed or system display face.
 
 ## Layout
 Photography expansion: student guidance includes a 245px-high airport photo (205px phone). The service showcase displays one large image and readable copy, with 420px desktop imagery, 440–470px tablet imagery and 270px phone imagery. Contact begins with a full-row Kathmandu photograph, 330px desktop, 260px tablet and 225px phone. Below-fold images use lazy loading, intrinsic dimensions and descriptive alt text. Preserve visible subjects while cropping; photographs illustrate services rather than confirmed availability.
 
-experience.css overrides style.css for the homepage; base form primitives remain in style.css. Wrapper max 1248px. Sticky header 88px desktop, 76px mobile. Split hero uses 1fr/1.05fr, forest copy panel and a real mountain photograph; mobile stacks at 560px. Desktop hero minimum 590px; mobile photograph 250px. Main sections use 90px vertical spacing, 60px at 800px and 48px at 560px.
+experience.css overrides style.css for the homepage; base form primitives remain in style.css. Scoped hero.css and services.css own their replacement sections. Wrapper max 1248px. Sticky header 88px desktop, 76px mobile. The purpose-led hero uses white ground, a 1.16fr/1fr split, direct service headline and real flight-window photography. Photo height is 515px desktop, 535px at 1100px, 520px at 800px and 255px on phones; hero stacks at 600px. Three service anchors span the row below, then stack on phones. Main sections use 90px vertical spacing, 60px at 800px and 48px at 560px.
 
 Destination bento: Sydney spans two rows at left, Tokyo and Bali have image/text rows at right; stacks on phones. Student guidance lives in a sage panel. Holidays use two photo-led editorial cards. Everest pairs a photograph with explanatory text. Practical services use a scoped #services editorial showcase: heading and introduction above a three-option selector, followed by one large image/copy panel. The panel stacks at 600px. Three booking steps form a forest panel. Native FAQs and contact complete the page. Base checkpoints: 1100px,800px,560px; service-specific phone breakpoint 600px. Verify the reported 1274px viewport alongside desktop and phone.
 
@@ -115,6 +115,7 @@ The raised sticky-header state is the only shadow; photography has no decorative
 Hero, student, process and contact panels use 24px corners (20px phone). Photo and holiday cards use 16px corners. Everest has a distinctive 90px top-right corner (65px phone). Primary controls and route pills use fully rounded corners. Native form controls retain 6px corners and visible focus.
 
 ## Components
+Hero: Flights & holidays. From Kathmandu. names the services and location. Request a flight quote selects flights and opens the planner; Explore holidays links to tours. Request-only copy and the actual office address appear beside these actions. Student, holiday and stay/transfer/itinerary anchors provide practical next steps. Planner focus waits for its disclosure expansion and is guarded against stealing focus after another action.
 Service showcase: services.css and services.js own the targeted redesign. Stays, Ground travel and Visa itineraries use ARIA tabs with associated tabpanels, roving tabindex, wrapping Left/Right arrows and Home/End. Each service retains its planning/contact action. A 380ms moving selection pill, 550ms photograph crop transition and 400ms copy transition respond to a choice, with prior animations cancelled on repeated input. Reduced motion disables the transitions and cancels active panel animations. Without JavaScript the selector stays hidden and all three service articles remain visible. No autoplay or invented inventory.
 Navigation includes Explore, Holidays, Student travel, Services, Contact and Plan a trip; mobile menu retains aria-expanded and Escape behavior. The hero primary action is pale green with a consistent stroked arrow. Route pills are native buttons with hover and focus states. Destination and service presets open and prefill the planner.
 

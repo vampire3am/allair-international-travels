@@ -2,7 +2,7 @@
 version: 1
 slug: "index-html"
 primary_target: "index.html"
-related_targets: ["style.css","experience.css","services.css","app.js","motion.js","services.js"]
+related_targets: ["style.css","experience.css","services.css","hero.css","app.js","motion.js","services.js"]
 ---
 
 # Homepage redesign
@@ -16,7 +16,7 @@ OWN-WORLD: Forest green #183e37, white, pale green #e0f0ca and sage surfaces. Se
 
 STORY: Visitors understand flights, student support and holidays, explore actual trip ideas, and prepare a detailed journey request. Live payment and ticketing are not represented as available before merchant/inventory onboarding.
 
-FIRST VIEWPORT: Clean logo/navigation followed by a split forest-green hero: Go a little further, supporting copy and pale-green primary action on the left; Himalayan photography on the right. Mobile stacks the headline and photograph. A single landscape crop arrival is the focal motion; same-page navigation eases to targets with cancellation and reduced-motion support. Planner remains an expandable sage row. Presets open, prefill and focus the planner.
+FIRST VIEWPORT: The user rejected the vague hero as meaningless. Replace it with Flights & holidays. From Kathmandu. on white ground with forest text, actual service explanation, a Request a flight quote action, holiday link and real office address. Flight-window photography on the right reinforces air travel. Three service anchors follow. Mobile stacks copy, photograph and anchors. Preserve restrained photo arrival, accessible smooth navigation and the expandable sage planner. Do not imply live booking or payment.
 
 FORM: User-pinned upgrades supersede the visual output of seed 54956b34. The latest request explicitly asks for stronger frontend components and smooth scrolling after rejecting the basic minimal result. Retain all useful content, three photographic destinations plus six route presets, native planning/FAQ controls and agency contact. Build distinct component compositions rather than repeating text rows. Avoid invented fares and unsupported claims.
 

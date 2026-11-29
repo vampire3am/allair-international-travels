@@ -78,7 +78,19 @@ function focusPlanner() {
   invalidateReview();
   document.querySelector("#booking").open = true;
   document.querySelector("#booking").scrollIntoView({ block: "start" });
-  destination.focus({ preventScroll: true });
+  const initiatingControl = document.activeElement;
+  // The disclosure's content is not focusable at the first frame of expansion.
+  // Wait for its 360ms transition, and never steal focus after another user action.
+  setTimeout(
+    () => {
+      if (
+        document.querySelector("#booking").open &&
+        document.activeElement === initiatingControl
+      )
+        destination.focus({ preventScroll: true });
+    },
+    matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 380,
+  );
 }
 function showReview(journey) {
   const list = document.querySelector("#review-details");

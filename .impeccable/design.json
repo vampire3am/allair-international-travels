@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T09:58:50.736Z",
+  "generatedAt": "2026-11-29T12:11:25.106Z",
   "title": "Design System: All Air International Travels & Tours",
   "extensions": {
     "colorMeta": {
@@ -142,7 +142,7 @@
   ],
   "narrative": {
     "northStar": "Room for the journey",
-    "overview": "Landscape-led forest-green frontend: split hero, asymmetric destinations, route pills, sage student guidance, photo holiday stories, an interactive large-image service showcase, forest process panel and native FAQs. Cancellable eased anchor navigation respects reduced motion. State-driven motion refines native disclosures, mobile menu, journey review, link arrows and photo frames. Active navigation reflects the reading section; reduced motion removes spatial effects. Real airport, hotel, vehicle, flight-window and Kathmandu photographs populate previously text-only sections with responsive crops and source credits. A single contact photograph arrival respects reduced motion. Service choice uses accessible tabs, a moving selection indicator and cancellable photograph/copy transitions; mobile stacks the selected panel and no-script mode shows all services.",
+    "overview": "Landscape-led forest-green frontend: a purpose-led white hero with explicit flights/holidays/Kathmandu messaging, asymmetric destinations, route pills, sage student guidance, photo holiday stories, an interactive large-image service showcase, forest process panel and native FAQs. Cancellable eased anchor navigation respects reduced motion. State-driven motion refines native disclosures, mobile menu, journey review, link arrows and photo frames. Active navigation reflects the reading section; reduced motion removes spatial effects. Real airport, hotel, vehicle, flight-window and Kathmandu photographs populate previously text-only sections with responsive crops and source credits. A single contact photograph arrival respects reduced motion. Service choice uses accessible tabs, a moving selection indicator and cancellable photograph/copy transitions; mobile stacks the selected panel and no-script mode shows all services. Hero actions start a flight enquiry, explore holidays or reach specific services. Flight-window imagery replaces the unrelated mountain hero; request-only conditions and office location remain visible.",
     "keyCharacteristics": [
       "Self-hosted Manrope with large regular-weight type.",
       "Real unobscured photography, forest contrast and sage surfaces.",

@@ -47,6 +47,7 @@
     <link rel="stylesheet" href="/style.css" />
     <link rel="stylesheet" href="/experience.css" />
     <link rel="stylesheet" href="/services.css" />
+    <link rel="stylesheet" href="/hero.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -92,34 +93,77 @@
       </div>
     </header>
     <main id="main">
-      <section id="hero" class="hero wrap" aria-labelledby="hero-heading">
+      <section
+        id="hero"
+        class="hero wrap booking-hero"
+        aria-labelledby="hero-heading"
+      >
         <div class="hero-head">
-          <h1 id="hero-heading">Go a little<br /><em>further.</em></h1>
-          <div>
-            <p>
-              From Kathmandu to your next chapter. Flights, thoughtful holidays
-              and the people who help bring it all together.
-            </p>
-            <div class="hero-actions">
-              <a class="button" href="#booking"
-                >Find your next journey
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M5 12h14m-6-6 6 6-6 6" /></svg></a
-              ><a class="hero-secondary" href="#routes">Explore destinations</a>
-            </div>
+          <h1 id="hero-heading">
+            Flights & holidays.<br />From <em>Kathmandu.</em>
+          </h1>
+          <p class="hero-description">
+            International flights, student fare enquiries and tailor-made
+            holidays. Plan your journey with the All Air travel desk in
+            Putalisadak.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="button" data-plan-service="flight">
+              Request a flight quote<svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" />
+              </svg>
+            </button>
+            <a class="hero-secondary" href="#tours">Explore holidays</a>
           </div>
+          <p class="hero-clarity">
+            Share your dates. Review the options with our desk.<br />No
+            reservation or payment is made by this website.
+          </p>
+          <a class="hero-office" href="#contact"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" />
+              <circle cx="12" cy="10" r="2.3" /></svg
+            >Star Mall, Putalisadak, Kathmandu</a
+          >
         </div>
-        <img
-          class="hero-photo"
-          src="/assets/destinations/nepal-himalayas-hero.jpg"
-          width="1600"
-          height="1067"
-          fetchpriority="high"
-          alt="Golden light on the snowy face of Annapurna I in Nepal."
-        />
-        <div class="photo-caption">
-          <span>Annapurna I, Nepal</span><span>Journeys begin in Nepal.</span>
-        </div>
+        <figure class="hero-flight-photo">
+          <img
+            class="hero-photo"
+            src="/assets/destinations/flight-window.jpg"
+            width="1200"
+            height="1800"
+            fetchpriority="high"
+            alt="An aircraft wing against a deep blue sky and orange sunset horizon."
+          />
+        </figure>
+        <nav
+          class="hero-service-links"
+          aria-label="Find the travel help you need"
+        >
+          <a href="#student"
+            ><span
+              ><strong>Flying for your studies?</strong
+              ><small>Student fares, baggage & arrival planning</small></span
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+          ></a>
+          <a href="#tours"
+            ><span
+              ><strong>Planning a holiday?</strong
+              ><small
+                >Personal itineraries for your dates and budget</small
+              ></span
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+          ></a>
+          <a href="#services"
+            ><span
+              ><strong>Need the rest arranged?</strong
+              ><small>Stays, ground travel & visa itineraries</small></span
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+          ></a>
+        </nav>
       </section>
       <div class="wrap booking-wrap">
         <details id="booking" class="planner-disclosure">
