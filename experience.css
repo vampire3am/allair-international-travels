@@ -1,0 +1,680 @@
+/* All Air: landscape-led travel components. Form primitives remain in style.css. */
+:root {
+  --ink: #183e37;
+  --muted: #53665f;
+  --accent: #183e37;
+  --accent-hover: #27594e;
+  --surface: #eef3ee;
+  --line: #d8e2db;
+  --radius: 16px;
+  scroll-behavior: smooth;
+}
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+.header-inner {
+  min-height: 88px;
+}
+.header-inner nav {
+  gap: 25px;
+}
+.brand small {
+  letter-spacing: 0.02em;
+}
+.button {
+  border-radius: 100px;
+  padding-inline: 26px;
+}
+.button svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  margin-left: 18px;
+}
+.hero {
+  margin-top: 28px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  min-height: 590px;
+  background: var(--ink);
+  border-radius: 24px;
+  overflow: hidden;
+  position: relative;
+}
+.hero-head {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  padding: 58px 48px;
+  gap: 30px;
+  color: #fff;
+}
+.hero-head h1 {
+  font-size: clamp(4rem, 6.7vw, 6rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  font-weight: 400;
+}
+.hero-head h1 em {
+  font-style: normal;
+  color: #cde4b3;
+}
+.hero-head > div {
+  padding: 0;
+}
+.hero-head p {
+  color: #d3e1da;
+  font-size: 1rem;
+  max-width: 34ch;
+  line-height: 1.8;
+}
+.hero-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 16px;
+}
+.hero-actions .button {
+  background: #e0f0ca;
+  color: #183e37;
+  border-color: transparent;
+}
+.hero-actions .button:hover {
+  background: #f1fade;
+}
+.hero-secondary {
+  color: #fff;
+  font-size: 0.875rem;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.hero-photo {
+  height: 100%;
+  min-height: 590px;
+  border-radius: 0;
+  object-position: 47% center;
+  animation: landscape-arrival 900ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.photo-caption {
+  position: absolute;
+  bottom: 22px;
+  right: 24px;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 100px;
+  padding: 10px 18px;
+  gap: 24px;
+  min-height: 0;
+  font-size: 0.75rem;
+}
+.photo-caption span:last-child {
+  display: none;
+}
+@keyframes landscape-arrival {
+  from {
+    clip-path: inset(0 0 0 12%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+.booking-wrap {
+  padding-top: 24px;
+}
+.planner-disclosure {
+  background: var(--surface);
+  border: 0;
+  border-radius: 16px;
+  padding: 0 30px;
+}
+.planner-disclosure > summary {
+  min-height: 90px;
+  padding-block: 24px;
+  font-size: 1.25rem;
+}
+.planner-disclosure > summary small {
+  font-size: 0.875rem;
+}
+.planner {
+  max-width: none;
+  padding-bottom: 35px;
+}
+.section {
+  padding-block: 90px;
+}
+.section-heading {
+  margin-bottom: 36px;
+}
+h2 {
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  font-weight: 400;
+  line-height: 1.12;
+}
+.section-heading p {
+  max-width: 34ch;
+  line-height: 1.7;
+}
+.destination-grid {
+  grid-template-columns: 1.25fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 24px 40px;
+}
+.destination {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 25px;
+  align-items: center;
+}
+.destination:first-child {
+  grid-row: 1/3;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+.destination img {
+  height: 235px;
+  width: 100%;
+  border-radius: 16px;
+}
+.destination:first-child img {
+  height: 345px;
+}
+.destination-meta {
+  padding: 0;
+}
+.destination:first-child .destination-meta {
+  padding-top: 22px;
+}
+.destination-meta h3 {
+  font-size: 1.65rem;
+}
+.destination-meta .destination-description {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  line-height: 1.75;
+}
+.destination-meta .text-link {
+  font-size: 0.8125rem;
+}
+.destination:first-child .destination-description {
+  max-width: 52ch;
+}
+.destination-note {
+  margin-top: 28px;
+}
+.route-directory {
+  padding-top: 20px;
+  margin-top: 26px;
+}
+.route-directory > div {
+  gap: 10px;
+}
+.route-directory button {
+  padding: 8px 17px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.route-directory button:hover {
+  background: var(--ink);
+  color: white;
+}
+.student-layout {
+  background: #eef3ee;
+  border: 0;
+  border-radius: 24px;
+  padding: 52px;
+  gap: 70px;
+  margin-block: 0 80px;
+  width: min(1248px, calc(100% - 96px));
+}
+.student-checklist article {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 24px;
+  padding-block: 18px;
+  border-top: 1px solid #cbd9cf;
+}
+.student-checklist article + article {
+  margin-top: 0;
+}
+.student-checklist h3 {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.student-checklist article p {
+  margin-top: 0;
+  font-size: 0.875rem;
+}
+.student-checklist .small-note {
+  margin-top: 6px;
+  padding-top: 15px;
+}
+.holiday-section {
+  border-top: 0;
+  padding-top: 0;
+}
+.holiday-grid {
+  gap: 28px;
+}
+.holiday-story {
+  background: #f4f5f1;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.holiday-story img {
+  height: 300px;
+  border-radius: 0;
+}
+.holiday-story > div {
+  padding: 0 28px 26px;
+}
+.holiday-story h3 {
+  font-size: 1.6rem;
+  margin-top: 25px;
+}
+.holiday-story .trip-outline {
+  color: var(--ink);
+}
+.experience-layout {
+  border: 0;
+  padding-block: 20px 85px;
+  gap: 65px;
+}
+.experience-layout img {
+  height: 460px;
+  border-radius: 16px 90px 16px 16px;
+}
+.practical-layout {
+  display: block;
+}
+.practical-layout > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+.practical-layout .section-intro {
+  max-width: 37ch;
+  margin: 0;
+  font-size: 0.9375rem;
+}
+.practical-services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 38px;
+}
+.practical-services article {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+.practical-services article + article {
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  margin-top: 0;
+}
+.practical-services h3 {
+  font-size: 1.3rem;
+  max-width: 20ch;
+}
+.practical-services p {
+  font-size: 0.875rem;
+}
+.planning-steps {
+  background: var(--ink);
+  color: #fff;
+  border: 0;
+  border-radius: 24px;
+  padding: 50px;
+  margin-bottom: 80px;
+}
+.planning-steps .section-heading p,
+.planning-steps p,
+.planning-steps li::marker {
+  color: #d3e1da;
+}
+.planning-steps h2 {
+  max-width: 18ch;
+}
+.planning-steps ol {
+  gap: 50px;
+}
+.planning-steps h3 {
+  color: #e0f0ca;
+}
+.faq-layout {
+  padding-top: 10px;
+  border: 0;
+}
+.service-list > details > summary {
+  padding-block: 26px;
+  min-height: 80px;
+}
+.service-list > details[open] > summary {
+  color: var(--focus);
+}
+.contact-layout {
+  background: var(--surface);
+  border: 0;
+  border-radius: 24px;
+  padding: 50px;
+  margin-bottom: 50px;
+}
+.contact-layout h2 {
+  max-width: 10ch;
+  font-size: 3.4rem;
+}
+.footer-bottom {
+  min-height: 95px;
+}
+.text-link {
+  transition: color 0.2s;
+}
+@media (max-width: 1100px) {
+  .hero-head {
+    padding: 40px 32px;
+  }
+  .hero-head h1 {
+    font-size: 4.7rem;
+  }
+  .header-inner nav {
+    gap: 18px;
+  }
+  .student-layout {
+    width: calc(100% - 64px);
+    padding: 40px;
+    gap: 40px;
+  }
+  .student-checklist article {
+    display: block;
+  }
+  .student-checklist article p {
+    margin-top: 9px;
+  }
+  .destination {
+    grid-template-columns: 140px 1fr;
+    gap: 20px;
+  }
+  .destination img {
+    height: 240px;
+  }
+  .destination:first-child img {
+    height: 330px;
+  }
+}
+@media (max-width: 800px) {
+  .header-inner nav {
+    gap: 0;
+  }
+  .hero {
+    min-height: 520px;
+    grid-template-columns: 1.05fr 1fr;
+  }
+  .hero-head {
+    gap: 25px;
+    padding: 35px 26px;
+  }
+  .hero-head h1 {
+    font-size: 3.8rem;
+  }
+  .hero-head > div {
+    display: block;
+  }
+  .hero-head p {
+    font-size: 0.875rem;
+  }
+  .hero-photo {
+    min-height: 520px;
+  }
+  .hero-actions .button {
+    padding-inline: 18px;
+    font-size: 0.8125rem;
+  }
+  .hero-actions .button svg {
+    margin-left: 10px;
+    width: 18px;
+  }
+  .destination-grid {
+    gap: 24px;
+  }
+  .destination {
+    display: block;
+  }
+  .destination img {
+    height: 190px;
+  }
+  .destination-meta {
+    padding-top: 16px;
+  }
+  .destination:first-child img {
+    height: 400px;
+  }
+  .student-layout {
+    width: calc(100% - 48px);
+    padding: 32px;
+    gap: 32px;
+  }
+  .section {
+    padding-block: 60px;
+  }
+  .student-layout {
+    padding: 32px;
+    margin-bottom: 60px;
+  }
+  .holiday-section {
+    padding-top: 0;
+  }
+  .holiday-story > div {
+    padding-inline: 22px;
+  }
+  .holiday-story img {
+    height: 220px;
+  }
+  .experience-layout {
+    gap: 32px;
+    padding-block: 0 60px;
+  }
+  .experience-layout img {
+    height: 400px;
+  }
+  .practical-layout > div:first-child {
+    display: block;
+  }
+  .practical-layout .section-intro {
+    margin-top: 18px;
+  }
+  .practical-services {
+    gap: 24px;
+  }
+  .practical-services h3 {
+    font-size: 1.1rem;
+  }
+  .planning-steps {
+    padding: 35px;
+    margin-bottom: 60px;
+  }
+  .planning-steps ol {
+    gap: 25px;
+  }
+  .contact-layout {
+    padding: 35px;
+  }
+  .contact-layout h2 {
+    font-size: 2.8rem;
+  }
+}
+@media (max-width: 560px) {
+  .header-inner {
+    min-height: 76px;
+  }
+  .hero {
+    margin-top: 16px;
+    grid-template-columns: 1fr;
+    border-radius: 20px;
+  }
+  .hero-head {
+    padding: 32px 26px;
+    gap: 22px;
+  }
+  .hero-head h1 {
+    font-size: 4rem;
+    line-height: 1.02;
+  }
+  .hero-head p {
+    font-size: 0.875rem;
+    max-width: 32ch;
+  }
+  .hero-actions {
+    margin-top: 22px;
+    gap: 9px;
+  }
+  .hero-actions .button {
+    min-height: 48px;
+    padding-inline: 20px;
+    font-size: 0.875rem;
+  }
+  .hero-photo {
+    min-height: 0;
+    height: 250px;
+  }
+  .photo-caption {
+    bottom: 14px;
+    right: 14px;
+    font-size: 0.6875rem;
+    padding: 7px 13px;
+  }
+  .booking-wrap {
+    padding-top: 16px;
+  }
+  .planner-disclosure {
+    padding-inline: 20px;
+  }
+  .planner-disclosure > summary {
+    font-size: 1.1rem;
+    min-height: 76px;
+  }
+  .section {
+    padding-block: 48px;
+  }
+  h2 {
+    font-size: 2.1rem;
+  }
+  .destination-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 25px;
+  }
+  .destination:first-child {
+    grid-row: auto;
+  }
+  .destination {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 20px;
+  }
+  .destination:first-child img {
+    height: 245px;
+  }
+  .destination img {
+    height: 210px;
+  }
+  .destination-meta {
+    padding: 0;
+  }
+  .destination-meta h3 {
+    font-size: 1.5rem;
+  }
+  .destination:first-child .destination-meta {
+    padding-top: 19px;
+  }
+  .route-directory button {
+    font-size: 0.8125rem;
+    padding-inline: 14px;
+  }
+  .student-layout {
+    width: calc(100% - 40px);
+    padding: 28px 24px;
+    margin-block: 0 48px;
+    gap: 25px;
+    border-radius: 20px;
+  }
+  .student-checklist article {
+    padding-block: 18px;
+  }
+  .holiday-section {
+    padding-top: 0;
+  }
+  .holiday-story img {
+    height: 220px;
+  }
+  .holiday-story > div {
+    padding: 0 22px 24px;
+  }
+  .experience-layout {
+    padding-block: 0 48px;
+    gap: 26px;
+  }
+  .experience-layout img {
+    height: 280px;
+    border-radius: 16px 65px 16px 16px;
+  }
+  .practical-layout > div:first-child {
+    margin-bottom: 28px;
+  }
+  .practical-services {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .practical-services h3 {
+    font-size: 1.25rem;
+    max-width: none;
+  }
+  .planning-steps {
+    padding: 28px 24px;
+    margin-bottom: 48px;
+    border-radius: 20px;
+  }
+  .planning-steps ol {
+    gap: 22px;
+  }
+  .planning-steps li {
+    border-color: #477066;
+  }
+  .faq-layout {
+    padding-top: 0;
+  }
+  .service-list > details > summary {
+    min-height: 75px;
+    padding-block: 22px;
+  }
+  .contact-layout {
+    padding: 28px 24px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+  }
+  .contact-layout h2 {
+    font-size: 2.65rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  .hero-photo {
+    animation: none;
+  }
+  .route-directory button,
+  .text-link {
+    transition: none;
+  }
+}

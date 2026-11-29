@@ -36,4 +36,6 @@ Destination photo origins: `assets/CREDITS.md`, `assets/destinations/manifest.js
 
 ## Minimal revision
 
+The subsequent frontend upgrade uses `experience.css` for the forest-green split hero, asymmetric destination layout, route pills, student panel, photo-led holiday cards, service comparison and process panel. Base form styles remain in `style.css`. `motion.js` provides eased same-page navigation, cancellation on user input, anchor focus and reduced-motion behavior; it does not intercept ordinary wheel scrolling.
+
 The owner rejected the earlier condensed headings, dark bands and oversized booking panel. The revised homepage uses one Manrope type family, white and charcoal surfaces and panoramic photography. The content expansion makes student guidance, holiday ideas, Everest experiences, stays, transfers and visa itinerary information visible, with six additional flight presets, booking steps and six FAQs. The planner remains expandable and all presets use the existing validated journey flow.

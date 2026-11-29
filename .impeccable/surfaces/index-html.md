@@ -2,7 +2,7 @@
 version: 1
 slug: "index-html"
 primary_target: "index.html"
-related_targets: ["style.css","app.js"]
+related_targets: ["style.css","experience.css","app.js","motion.js"]
 ---
 
 # Homepage redesign
@@ -10,15 +10,15 @@ related_targets: ["style.css","app.js"]
 Mode: Persuade, with a journey-planning task. User rejected the first implementation as dated and explicitly requested minimalism. This latest instruction replaces the earlier airport-wayfinding styling. Code-led workflow remains approved.
 
 ## Direction contract
-THESIS: A minimal travel homepage makes the agency and next step immediately understandable. Remove condensed display lettering, utility bars, colored service bands, oversized form panels and duplicated marketing passages.
+THESIS: The user rejected the plain minimal page as basic and requests upgraded components and smooth scrolling. Build a landscape-led travel experience with distinctive compositions while keeping the useful content and clear planning path.
 
-OWN-WORLD: White ground, charcoal ink, muted green-gray secondary text and thin neutral rules. One self-hosted Manrope family at regular, medium and semibold weights. Natural photographs remain unobscured, with rounded corners and no text overlay. Understated dark controls and no decorative shadows.
+OWN-WORLD: Forest green #183e37, white, pale green #e0f0ca and sage surfaces. Self-hosted Manrope with large regular-weight headlines. Real unobscured photographs, asymmetric destination composition, photo-led holiday stories, a sage student panel and compact three-column service comparison. No decorative shadows or fake material.
 
 STORY: Visitors understand flights, student support and holidays, explore actual trip ideas, and prepare a detailed journey request. Live payment and ticketing are not represented as available before merchant/inventory onboarding.
 
-FIRST VIEWPORT: A clean logo/navigation row; large regular-weight Kathmandu headline on the left and a short introduction/action on the right; one panoramic Himalayan photograph below. The planner is a single expandable row rather than a permanent side panel. Signature interaction: choosing a destination opens and prefills the planner, then focuses the destination; reduced motion is respected.
+FIRST VIEWPORT: Clean logo/navigation followed by a split forest-green hero: Go a little further, supporting copy and pale-green primary action on the left; Himalayan photography on the right. Mobile stacks the headline and photograph. A single landscape crop arrival is the focal motion; same-page navigation eases to targets with cancellation and reduced-motion support. Planner remains an expandable sage row. Presets open, prefill and focus the planner.
 
-FORM: User-pinned minimal revision supersedes the visual output of seed 54956b34. The follow-up asks for more content after inspecting both live sites. Preserve minimal styling while making student guidance, holiday ideas, Everest experiences, stays, transfers, booking steps and FAQ visible. Three photographic destinations plus six route presets lead into the planner. Avoid repeated service summaries, invented fares and unsupported claims. Agency contact and booking/privacy guidance remain present.
+FORM: User-pinned upgrades supersede the visual output of seed 54956b34. The latest request explicitly asks for stronger frontend components and smooth scrolling after rejecting the basic minimal result. Retain all useful content, three photographic destinations plus six route presets, native planning/FAQ controls and agency contact. Build distinct component compositions rather than repeating text rows. Avoid invented fares and unsupported claims.
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 

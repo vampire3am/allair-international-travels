@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27T09:03:11.404Z",
+  "generatedAt": "2026-11-29T08:56:04.023Z",
   "title": "Design System: All Air International Travels & Tours",
   "extensions": {
     "colorMeta": {
@@ -142,11 +142,11 @@
   ],
   "narrative": {
     "northStar": "Room for the journey",
-    "overview": "The user-pinned minimal revision uses white space, charcoal text, one Manrope family, natural photographs and modest dark buttons. Visible content covers three photo destinations plus six flight presets, student guidance, Dubai/Thailand holiday stories, an Everest experience, stays/transfers/visa itineraries, three planning steps, six FAQs and contact. Native disclosures contain the planner, preferences, FAQs and booking/privacy guidance.",
+    "overview": "Landscape-led forest-green frontend: split hero, asymmetric destinations, route pills, sage student guidance, photo holiday stories, three-column services, forest process panel and native FAQs. Cancellable eased anchor navigation respects reduced motion.",
     "keyCharacteristics": [
-      "Single-family typography and quiet neutral hierarchy.",
-      "Unobscured photography, thin rules and no decorative shadows.",
-      "Visible travel guidance and actions; collapsed planner and FAQs."
+      "Self-hosted Manrope with large regular-weight type.",
+      "Real unobscured photography, forest contrast and sage surfaces.",
+      "Distinct responsive components and cancellable smooth navigation; honest journey requests."
     ],
     "rules": [
       {

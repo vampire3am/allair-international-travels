@@ -45,6 +45,7 @@
       crossorigin
     />
     <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/experience.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -82,7 +83,8 @@
           ><span>Menu</span>
         </button>
         <nav id="primary-nav" aria-label="Main navigation">
-          <a href="#routes">Destinations</a><a href="#services">Our services</a
+          <a href="#routes">Explore</a><a href="#tours">Holidays</a
+          ><a href="#student">Student travel</a><a href="#services">Services</a
           ><a href="#contact">Contact</a
           ><a class="button button-small" href="#booking">Plan a trip</a>
         </nav>
@@ -91,13 +93,19 @@
     <main id="main">
       <section id="hero" class="hero wrap" aria-labelledby="hero-heading">
         <div class="hero-head">
-          <h1 id="hero-heading">From Kathmandu.<br />To somewhere new.</h1>
+          <h1 id="hero-heading">Go a little<br /><em>further.</em></h1>
           <div>
             <p>
-              Flights, holidays and a little local know-how. Your next journey
-              starts here.
+              From Kathmandu to your next chapter. Flights, thoughtful holidays
+              and the people who help bring it all together.
             </p>
-            <a class="text-link" href="#booking">Let’s plan it</a>
+            <div class="hero-actions">
+              <a class="button" href="#booking"
+                >Find your next journey
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14m-6-6 6 6-6 6" /></svg></a
+              ><a class="hero-secondary" href="#routes">Explore destinations</a>
+            </div>
           </div>
         </div>
         <img
@@ -109,8 +117,7 @@
           alt="Golden light on the snowy face of Annapurna I in Nepal."
         />
         <div class="photo-caption">
-          <span>Annapurna I, Nepal</span
-          ><span>All Air International Travels & Tours</span>
+          <span>Annapurna I, Nepal</span><span>Journeys begin in Nepal.</span>
         </div>
       </section>
       <div class="wrap booking-wrap">
@@ -835,5 +842,6 @@
     </footer>
     <script type="module" src="/cms-runtime.js"></script>
     <script type="module" src="/app.js"></script>
+    <script type="module" src="/motion.js"></script>
   </body>
 </html>

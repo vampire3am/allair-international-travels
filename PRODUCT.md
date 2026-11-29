@@ -21,6 +21,8 @@ Retain name/logo, office/contact details, core travel services and existing staf
 All Air International Travels & Tours name and existing logo. User requests a professional redesign with fewer generic AI-looking patterns, useful populated layouts and removal of unnecessary decoration. The first condensed-type, colored-band implementation was rejected as dated. Keep the minimalistic Manrope, white and charcoal direction. The latest follow-up asks for more useful content after comparing the live preview and original site: visible student guidance, travel ideas and service details, with progressive disclosure reserved for planning and FAQs.
 
 ## Product Principles
+Latest frontend steering: the plain minimal implementation was judged too basic. Upgrade to stronger landscape-led components, forest-green contrast and smooth cancellable anchor scrolling, preserving useful content and validated planning.
+
 Make the next step clear. Ground claims in actual agency/provider information. Keep booking state and validation explicit. Keep customer data out of public/browser-only staff records. Preserve user control and accessible native interactions.
 
 ## Evidence on Hand
